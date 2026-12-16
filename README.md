@@ -1,8 +1,8 @@
 ### Hi there 👋
-I'm MDK
+#### I'm MDK
 A student and a programmer
 Interested in music, video games and computer stuff
-Experiences:
+#### Experiences:
 - Python, C++, C#, Java
 - HTML, CSS, JS
 - Unity engine
