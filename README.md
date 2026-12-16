@@ -1,12 +1,14 @@
 ### Hi there 👋
 #### I'm MDK
 A student and a programmer
-Interested in music, video games and computer stuff
+
+Interested in music, video games and computer stuff.
 #### Experiences:
 - Python, C++, C#, Java
 - HTML, CSS, JS
 - Unity engine
-😀
+
+👨‍💻
 <!--
 **MDK84/MDK84** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
