@@ -38,11 +38,11 @@ jobs:
           plugin_achievements: yes
           plugin_achievements_display: compact
           plugin_achievements_ignored: explorer, automater, infographile
-          plugin_wakatime: yes
-          plugin_wakatime_days: 14
-          plugin_wakatime_limit: 5
-          plugin_wakatime_sections: time, projects-graphs, languages, languages-graphs, editors, os
-          plugin_wakatime_token: ${{ secrets.WAKATIME_API_KEY }}
+          plugin_wakatime: no
+          # plugin_wakatime_days: 14
+          # plugin_wakatime_limit: 5
+          # plugin_wakatime_sections: time, projects-graphs, languages, languages-graphs, editors, os
+          # plugin_wakatime_token: ${{ secrets.WAKATIME_API_KEY }}
           plugin_languages: yes
           plugin_languages_analysis_timeout: 15
           plugin_languages_categories: markup, programming
