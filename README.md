@@ -24,4 +24,4 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-<!-- ![Metrics](/github-metrics.svg) -->
+![Metrics](/github-metrics.svg)
